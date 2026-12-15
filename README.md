@@ -2,7 +2,8 @@
 
 Student practice website: https://llpmllwd.github.io/ielts-reading-studio/
 
-- `reading-skills.html`: 14 pre-mock IELTS Academic Reading strategy lessons, 42 auto-checked guided questions, worked examples, and browser-based progress saving. No exam timer. Recommended before the mock tests.
+- `reading-vocabulary.html`: 60 academic vocabulary entries across six themes, contextual examples, synonyms, antonyms/contrasts, repeatable 10-question synonym/antonym quizzes and 10 meaning-preserving paraphrasing exercises. Stores practice answers locally.
+- `reading-skills.html`: 14 pre-mock IELTS Academic Reading strategy lessons, 42 auto-checked guided questions with clickable supporting-text highlights, worked examples, and browser-based progress saving. No exam timer. Recommended before the mock tests.
 - `index.html`: Full IELTS Academic Reading mock exam (40 questions, no timer).
 - `reading-tests-16-17.html`: Three full untimed IELTS-style reading papers sourced from the teacher-uploaded Reading Tests 16, 17 and 21 PDFs (3 passages and 40 questions each). Students can save responses, self-check, export CSV, and submit via the existing Supabase integration.
 - `practice.html`: 6 types of reading practice, 6 passages, 48 questions, no timer.
