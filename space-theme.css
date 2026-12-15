@@ -1,0 +1,122 @@
+/* IELTS Reading Studio · Space Pop design system
+   Visual language based on teacher-provided reference:
+   royal blue, pink planet, turquoise accents, halftone/star motifs.
+   Reading paper backgrounds remain light for long-form legibility. */
+:root{
+  --orbit-blue:#10449c;
+  --orbit-deep:#092b75;
+  --orbit-indigo:#124fb1;
+  --orbit-pink:#fa8dea;
+  --orbit-turquoise:#31e1dc;
+  --orbit-paper:#ffffff;
+  --orbit-ink:#192b48;
+  --orbit-muted:#50647e;
+}
+html{background:#edf4ff}
+body{
+  color:var(--orbit-ink);
+  background-color:#edf4ff;
+  background-image:
+    radial-gradient(circle at 8% 11%,rgba(49,225,220,.17) 0 60px,transparent 61px),
+    radial-gradient(circle at 94% 25%,rgba(250,141,234,.16) 0 92px,transparent 93px),
+    linear-gradient(160deg,#e7efff 0%,#f4f6ff 48%,#e7f9fa 100%);
+  background-attachment:fixed;
+}
+a{color:#1453ab}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--orbit-turquoise);outline-offset:2px}
+header{
+  background:linear-gradient(112deg,var(--orbit-deep),var(--orbit-blue) 69%,#1559b8)!important;
+  color:#fff!important;
+  border-bottom:4px solid var(--orbit-turquoise)!important;
+  box-shadow:0 6px 20px #09316922;
+}
+header a,header .brand,header .logo,header strong,header b{color:#fff!important}
+header small,header .brand span,header .brand small,header .logo small{color:#cce3ff!important}
+header nav a,header .toplinks a{color:#dcfaff!important;text-decoration-color:#72eae5}
+header nav a:hover,header .toplinks a:hover{color:#fff!important}
+button.primary,.btn.primary,button#check,button#submit,button#send,button#teacherSubmit{
+  color:#fff!important;
+  border-color:#1451ae!important;
+  background:linear-gradient(135deg,#154cba,#2877d4)!important;
+  box-shadow:0 5px 12px #154cba24;
+}
+button.primary:hover,.btn.primary:hover{filter:brightness(1.08)}
+button:not(.primary):not(.btn.primary){transition:box-shadow .15s,transform .15s}
+button:hover:not(:disabled){box-shadow:0 4px 12px #14479a18}
+h1,h2,h3{letter-spacing:-.025em}
+.intro>h1,.intro h1,main>h1,.wrap>h1{color:#113c92}
+.intro .eyebrow,.eyebrow,.tag,.badge{color:#145bb0}
+.panel,.paper,.testcard,.card,.quiz-card,.question,.q,.result,.review{
+  border-color:#c9d9ef!important;
+  border-radius:15px!important;
+  box-shadow:0 6px 24px rgba(10,46,123,.07);
+}
+.panel,.paper,.testcard,.card,.quiz-card{background:#fff!important}
+.panel.lesson,.passage,.pane.reading,.reading{color:#182e4b}
+.pane{background:#fff!important}
+.nav{border:1px solid #bfd6ef!important;box-shadow:0 10px 25px #144ea611}
+.nav button.selected,.studybar button.selected,.tab.active,.tab.active,.tab.active{
+  background:linear-gradient(130deg,#10419b,#1b5abb)!important;
+  color:#fff!important;border-color:#10419b!important
+}
+.nav button.done:not(.selected){border-left:4px solid #2bd4cc}
+.toolbar,.tools{background:#fff!important;border-color:#c9d9ef!important}
+.strat,.note,.instructions,.notice,.example{
+  border-radius:13px!important;
+  border-color:#cae0f5;
+}
+.strat{border-left:5px solid var(--orbit-pink);background:#fff4fd!important}
+.example{background:#e9f8ff!important;border:1px solid #b2e7f1!important}
+.notice,.instructions,.note{background:#edf5ff!important;color:#234c79!important}
+.question,.q,.quiz-card{border:1px solid #d0e0f4!important}
+.feedback.correct,.feedback.good,.result.right,.review.good{background:#e9f9f2!important;border-color:#25a881!important}
+.feedback.incorrect,.feedback.bad,.result.wrong,.review.bad{background:#fff4ef!important;border-color:#db8d60!important}
+.evidence-mark,mark.evidence-mark{background:#ffe989!important;color:#382b00!important}
+.syn{background:#dffaf8!important;color:#056964!important}
+.ant{background:#ffebf8!important;color:#952e7b!important}
+.studybar button.selected{box-shadow:0 4px 12px #1052a33a}
+input[type=radio],input[type=checkbox]{accent-color:#1358ba}
+progress{accent-color:#26bdb7}
+header .brand,header .logo{position:relative}
+@media(min-width:840px){
+  .intro:not(#intro){
+    position:relative;
+    overflow:hidden;
+    padding-top:34px;
+    padding-bottom:27px;
+  }
+  .intro:not(#intro)::before{
+    content:"";
+    position:absolute;
+    right:1.5%;
+    top:4px;
+    width:108px;height:95px;
+    border-radius:52% 48% 64% 40%;
+    background:
+      radial-gradient(circle at 77% 24%,#fff 0 3px,transparent 4px),
+      radial-gradient(circle at 29% 55%,var(--orbit-turquoise) 0 8px,transparent 9px),
+      var(--orbit-pink);
+    transform:rotate(-15deg);
+    opacity:.69;
+    pointer-events:none;
+    box-shadow:0 0 0 10px #31e1dc14;
+  }
+}
+@media(min-width:1100px){
+  .intro:not(#intro)::after{
+    content:"";
+    position:absolute;
+    right:12%;top:16px;width:100px;height:78px;
+    background-image:radial-gradient(#1460b5 1.5px,transparent 1.6px);
+    background-size:9px 9px;
+    opacity:.35;pointer-events:none;
+  }
+}
+@media(max-width:720px){
+  header{height:auto}
+  .intro:not(#intro)::before,.intro:not(#intro)::after{display:none}
+}
+@media print{
+  body{background:white!important}
+  header{background:white!important;color:#000!important;border:0!important}
+}
