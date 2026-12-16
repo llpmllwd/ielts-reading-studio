@@ -1,0 +1,27 @@
+/* English vocabulary definition popup shared by student pages */
+.rd-popup[hidden],.rd-lookup[hidden]{display:none!important}
+.rd-popup,.rd-lookup{position:fixed!important;z-index:2147483600!important;box-sizing:border-box}
+.rd-popup{
+  padding:15px 16px!important;
+  max-width:calc(100vw - 24px);
+  max-height:min(68vh,480px);
+  overflow-y:auto;
+  border:2px solid #31e1dc!important;
+  border-radius:17px!important;
+  box-shadow:0 12px 40px #0c246166!important;
+  color:#21334c!important;
+  background:#fff!important;
+  font-family:system-ui,-apple-system,Segoe UI,sans-serif!important;
+  line-height:1.5!important;
+}
+.rd-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.rd-title{font-size:21px!important;font-weight:800!important;text-transform:none!important;overflow-wrap:anywhere}
+.rd-close{min-height:32px!important;min-width:34px!important;padding:2px 9px!important;border:0!important;border-radius:8px!important;background:#e9f2fb!important;color:#183864!important;font-size:22px!important;line-height:1!important}
+.rd-entry{border-top:1px solid #e6ebf2;padding:9px 0 4px}
+.rd-entry p{margin:6px 0!important;font-size:13px!important;color:#23374e!important;line-height:1.55!important}
+.rd-pos{display:inline-block;background:#eff0ff;color:#3855a8;border-radius:7px;padding:3px 7px;font-size:11px;font-weight:750}
+.rd-example{font-style:italic}.rd-syn{color:#00776e!important}.rd-ant{color:#a14e78!important}
+.rd-credit{display:block;border-top:1px solid #e8ecf2;margin-top:9px;padding-top:8px;font-size:10px!important;color:#6c7990!important}
+.rd-note{font-size:13px!important;line-height:1.5!important;color:#556987!important}
+.rd-lookup{font-size:13px!important;text-align:center;padding:9px 12px!important;background:#114a9f!important;color:#fff!important;border:1px solid #31e1dc!important;border-radius:11px!important;box-shadow:0 8px 20px #123b7e55!important}
+@media(max-width:700px){.rd-popup{max-height:55vh}}
