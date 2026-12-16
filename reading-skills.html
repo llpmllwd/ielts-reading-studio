@@ -31,7 +31,7 @@ progress{height:13px;accent-color:#1d66bd;max-width:230px}
 #moduleScore{font-weight:700}.evidence-mark{background:#ffe188;color:#34280a;border-radius:3px;padding:1px 2px;box-shadow:0 0 0 2px #ffdfa4}.evidence-btn{margin-top:8px;font-size:12px;padding:8px 11px}.lexicon-link{display:inline-block;margin:0 0 12px;padding:10px 13px;background:#e8f3f6;color:#075965;border-radius:9px;text-decoration:none;font-weight:750}#fullScores{margin-top:8px}
 @media(max-width:1050px){.layout{grid-template-columns:1fr}.nav{position:static;max-height:none;display:flex;overflow:auto;gap:5px;white-space:nowrap}.nav button{min-width:135px;width:auto}.work{grid-template-columns:1fr 1fr}}
 @media(max-width:730px){.layout,.intro{padding-left:12px;padding-right:12px}.work{grid-template-columns:1fr}.panel{padding:18px}.nav{padding:7px}.toolbar{align-items:flex-start}header{padding:12px}.toplinks{font-size:12px}}
-</style><link rel="stylesheet" href="./space-theme.css?v=1"></head><body>
+</style><link rel="stylesheet" href="./space-theme.css?v=1"><link rel="stylesheet" href="./reading-dictionary.css?v=1"></head><body>
 <header><div class="brand">IELTS READING STUDIO<span>FOUNDATIONS · STRATEGY · GUIDED PRACTICE</span></div><div class="toplinks"><a href="./index.html">Mock 1</a><a href="./reading-tests-16-17.html">Tests 16 · 17 · 21</a><a href="./practice.html">Practice by Type</a></div></header>
 <section class="intro"><span class="eyebrow">Read first · Practise next · Mock test last</span><h1>Reading Skills Lab</h1><p class="muted">An interactive, step-by-step bridge to full-length Academic Reading. Each lesson explains a technique, models it and gives six guided questions. Work at your own pace: no timer or forced exam lock.</p>
 <div class="toolbar"><label for="student"><b>Student name</b></label><input id="student" autocomplete="name" placeholder="Enter a name"><span id="progressLabel" class="small muted">0 / 14 lessons complete</span><progress id="progress" max="14" value="0"></progress><button id="reset" title="Clear saved answers for this name">Reset progress</button></div></section>
@@ -74,4 +74,4 @@ $('next').onclick=()=>{if(active<lessons.length-1){active++;persist();render();w
 $('student').addEventListener('change',hydrate);
 $('reset').onclick=()=>{if(!student){alert('Enter a name first.');return}if(!confirm('Clear all saved skills answers for '+student+' on this browser?'))return;localStorage.removeItem(storage());answers={};reviewed={};active=0;render()};
 render();
-</script></body></html>
+</script><script src="./reading-dictionary.js?v=1"></script></body></html>
